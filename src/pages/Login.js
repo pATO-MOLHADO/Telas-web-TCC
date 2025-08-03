@@ -120,7 +120,7 @@ const Login = () => {
         </div>
 
         <div className="login-info">
-          <h3>Bem-vindo ao Mente Saudável</h3>
+          <h3>Bem-vindo ao Cedro</h3>
           <p>
             Nossa plataforma oferece apoio psicológico especializado para pessoas que enfrentam vícios e depressão.
           </p>

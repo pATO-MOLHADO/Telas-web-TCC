@@ -8,7 +8,7 @@ const Header = () => {
       <div className="container">
         <div className="nav-content">
           <Link to="/" className="logo">
-            <h2>Mente Saudável</h2>
+            <img src="/images/logo.svg" alt="Cedro" className="logo-img" />
           </Link>
           <nav className="nav">
             <Link to="/" className="nav-link">Início</Link>

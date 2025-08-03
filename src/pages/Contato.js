@@ -51,7 +51,7 @@ const Contato = () => {
               </div>
               <div className="info-item">
                 <h3>Email</h3>
-                <p>contato@mentesaudavel.com.br</p>
+                <p>contato@cedro.com.br</p>
               </div>
               <div className="info-item">
                 <h3>Horário de Atendimento</h3>

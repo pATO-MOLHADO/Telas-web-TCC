@@ -1,0 +1,60 @@
+<svg width="140" height="45" viewBox="0 0 140 45" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2E7D32;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#4CAF50;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFC107;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="leafGradient" cx="50%" cy="30%" r="70%">
+      <stop offset="0%" style="stop-color:#8BC34A;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2E7D32;stop-opacity:1" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Árvore Cedro Detalhada -->
+  <g transform="translate(3, 3)">
+    <!-- Raízes -->
+    <path d="M12 32 Q8 35 5 32 M18 32 Q22 35 25 32" stroke="#5D4037" stroke-width="1.5" fill="none" opacity="0.6"/>
+    
+    <!-- Tronco principal -->
+    <rect x="13" y="20" width="7" height="15" fill="#6D4C41" rx="2"/>
+    <rect x="14" y="21" width="5" height="13" fill="#8D6E63" rx="1"/>
+    
+    <!-- Textura do tronco -->
+    <line x1="15" y1="22" x2="15" y2="33" stroke="#5D4037" stroke-width="0.5" opacity="0.7"/>
+    <line x1="17" y1="23" x2="17" y2="32" stroke="#5D4037" stroke-width="0.5" opacity="0.7"/>
+    
+    <!-- Galhos -->
+    <path d="M13 22 Q8 20 6 18" stroke="#6D4C41" stroke-width="2" fill="none"/>
+    <path d="M20 22 Q25 20 27 18" stroke="#6D4C41" stroke-width="2" fill="none"/>
+    <path d="M14 18 Q10 16 8 14" stroke="#6D4C41" stroke-width="1.5" fill="none"/>
+    <path d="M19 18 Q23 16 25 14" stroke="#6D4C41" stroke-width="1.5" fill="none"/>
+    
+    <!-- Copa da árvore - camadas -->
+    <ellipse cx="16.5" cy="18" rx="12" ry="8" fill="url(#leafGradient)" opacity="0.8"/>
+    <ellipse cx="14" cy="15" rx="9" ry="6" fill="url(#leafGradient)" opacity="0.9"/>
+    <ellipse cx="19" cy="15" rx="9" ry="6" fill="url(#leafGradient)" opacity="0.9"/>
+    <ellipse cx="16.5" cy="12" rx="7" ry="5" fill="#A5D6A7" opacity="0.8"/>
+    
+    <!-- Folhas individuais -->
+    <circle cx="8" cy="16" r="2.5" fill="#4CAF50" opacity="0.9"/>
+    <circle cx="25" cy="16" r="2.5" fill="#4CAF50" opacity="0.9"/>
+    <circle cx="12" cy="10" r="2" fill="#66BB6A" opacity="0.8"/>
+    <circle cx="21" cy="10" r="2" fill="#66BB6A" opacity="0.8"/>
+    <circle cx="16.5" cy="8" r="1.5" fill="#81C784" opacity="0.9"/>
+    
+    <!-- Detalhes de luz -->
+    <ellipse cx="14" cy="13" rx="3" ry="2" fill="#C8E6C9" opacity="0.6"/>
+    <ellipse cx="19" cy="13" rx="3" ry="2" fill="#C8E6C9" opacity="0.6"/>
+  </g>
+  
+  <!-- Texto CEDRO -->
+  <text x="45" y="28" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="url(#logoGradient)">
+    CEDRO
+  </text>
+  
+  <!-- Subtítulo -->
+  <text x="45" y="38" font-family="Arial, sans-serif" font-size="9" fill="#6C757D">
+    Ajuda Psicológica
+  </text>
+</svg>

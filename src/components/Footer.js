@@ -7,7 +7,7 @@ const Footer = () => {
       <div className="container">
         <div className="footer-content">
           <div className="footer-section">
-            <h3>Mente Saudável</h3>
+            <h3>Cedro</h3>
             <p>Oferecemos apoio psicológico especializado para pessoas que enfrentam vícios e depressão.</p>
           </div>
           <div className="footer-section">
@@ -26,7 +26,7 @@ const Footer = () => {
           </div>
         </div>
         <div className="footer-bottom">
-          <p>&copy; 2024 Mente Saudável. Todos os direitos reservados.</p>
+          <p>&copy; 2024 Cedro. Todos os direitos reservados.</p>
         </div>
       </div>
     </footer>

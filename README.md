@@ -1,4 +1,4 @@
-# Mente Saudável - Site de Ajuda Psicológica
+# Cedro - Site de Ajuda Psicológica
 
 Este é um projeto de TCC desenvolvido em React para um site de ajuda psicológica especializado no tratamento de vícios e depressão.
 

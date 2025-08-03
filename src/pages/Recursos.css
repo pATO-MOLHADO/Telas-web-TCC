@@ -1,0 +1,84 @@
+.recursos {
+  padding-top: 80px;
+}
+
+.recursos-hero {
+  background-color: var(--cinza-claro);
+}
+
+.recursos-intro {
+  font-size: 1.2rem;
+  max-width: 800px;
+  margin: 0 auto;
+  color: var(--texto-escuro);
+}
+
+.recursos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.recurso-categoria h2 {
+  color: var(--verde-principal);
+  margin-bottom: 20px;
+  border-bottom: 2px solid var(--dourado);
+  padding-bottom: 10px;
+}
+
+.recurso-card {
+  background: var(--branco);
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+}
+
+.recurso-card h3 {
+  color: var(--verde-escuro);
+  margin-bottom: 15px;
+}
+
+.recurso-card p {
+  margin-bottom: 20px;
+  color: var(--texto-escuro);
+}
+
+.exercicio-steps p {
+  background-color: var(--cinza-claro);
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 5px;
+  border-left: 3px solid var(--verde-principal);
+}
+
+.emergencia {
+  border: 2px solid var(--dourado);
+  background: linear-gradient(135deg, #fff, #fffbf0);
+}
+
+.contatos-emergencia {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contato {
+  background-color: var(--verde-principal);
+  color: var(--branco);
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.contato strong {
+  display: block;
+  margin-bottom: 5px;
+  color: var(--dourado);
+}
+
+.contato p {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: bold;
+}

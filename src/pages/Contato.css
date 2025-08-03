@@ -1,0 +1,93 @@
+.contato {
+  padding-top: 80px;
+}
+
+.contato-hero {
+  background-color: var(--cinza-claro);
+}
+
+.contato-intro {
+  font-size: 1.2rem;
+  max-width: 800px;
+  margin: 0 auto;
+  color: var(--texto-escuro);
+}
+
+.contato-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  margin-top: 40px;
+}
+
+.contato-info h2,
+.contato-form h2 {
+  color: var(--verde-principal);
+  margin-bottom: 30px;
+}
+
+.info-item {
+  margin-bottom: 25px;
+  padding: 20px;
+  background-color: var(--cinza-claro);
+  border-radius: 8px;
+  border-left: 4px solid var(--dourado);
+}
+
+.info-item h3 {
+  color: var(--verde-escuro);
+  margin-bottom: 10px;
+}
+
+.info-item p {
+  margin: 5px 0;
+  color: var(--texto-escuro);
+}
+
+.contato-form {
+  background: var(--branco);
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--verde-escuro);
+  font-weight: bold;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 5px;
+  font-size: 16px;
+  transition: border-color 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--verde-principal);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+@media (max-width: 768px) {
+  .contato-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}
